@@ -1,0 +1,48 @@
+.pipx-btn {
+  all: initial;
+  position: fixed;
+  z-index: 2147483647;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: rgba(20, 20, 22, 0.72);
+  color: #fff;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.92);
+  transition: opacity 0.15s ease, transform 0.15s ease, background 0.15s ease;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+.pipx-btn.pipx-show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: scale(1);
+}
+.pipx-btn:hover {
+  background: rgba(10, 132, 255, 0.92);
+}
+.pipx-btn svg {
+  display: block;
+}
+
+.pipx-prompt {
+  all: initial;
+  position: fixed;
+  z-index: 2147483647;
+  left: 50%;
+  bottom: 32px;
+  transform: translateX(-50%);
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: #0a84ff;
+  color: #fff;
+  font: 600 14px -apple-system, BlinkMacSystemFont, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+}
